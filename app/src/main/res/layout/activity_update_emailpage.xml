@@ -99,7 +99,7 @@
         app:layout_constraintTop_toBottomOf="@+id/textEdit_userEmail" />
 
     <androidx.appcompat.widget.AppCompatButton
-        android:id="@+id/btn_UpdateEmail"
+        android:id="@+id/btn_UpdateUserName"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_margin="60dp"
